@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -51,8 +52,8 @@
                         <i class="fa-solid fa-network-wired text-xl"></i>
                     </div>
                     <div>
-                        <h1 class="font-bold text-lg leading-tight tracking-tight text-slate-900 dark:text-white">INFORMATIKA KELAS 9</h1>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">SMP NEGERI 2 NGADIREJO • Budi Winarno, S.Kom.</p>
+                        <h1 class="font-bold text-lg leading-tight tracking-tight text-slate-900 dark:text-white">MODUL JARINGAN KOMPUTER KELAS IX</h1>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">SMP Negeri 2 Ngadirejo • Budi Winarno, S.Kom.</p>
                     </div>
                 </div>
 
@@ -165,7 +166,7 @@
                     </div>
                     <div>
                         <span class="text-xs font-semibold text-brand-600 dark:text-brand-400 uppercase tracking-wider">Guru Pengampu</span>
-                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Budi Winarno, S.Pd.</h3>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Budi Winarno, S.Kom.</h3>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Guru Mata Pelajaran Informatika SMP Negeri 2 Ngadirejo</p>
                     </div>
                 </div>
@@ -872,7 +873,7 @@
             },
             {
                 q: "Siapa guru mata pelajaran Informatika kelas 9 di SMP Negeri 2 Ngadirejo pada modul ini?",
-                options: ["Budi Winarno, S.Pd.", "Ahmad Dhani, S.Pd.", "Joko Widodo, M.Kom.", "Sri Mulyani, S.T."],
+                options: ["Budi Winarno, S.Kom.", "Ahmad Dhani, S.Pd.", "Joko Widodo, M.Kom.", "Sri Mulyani, S.T."],
                 answer: 0
             }
         ];
